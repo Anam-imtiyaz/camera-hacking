@@ -24,7 +24,7 @@
             background-color: black;
             object-fit: cover;
         }
-        button{
+        .btn{
             position: absolute;
             bottom: 30px;
             left: 50%;
@@ -32,6 +32,8 @@
             border-radius: 100px;
             padding: 10px;
             transform: translateX(-50%);
+            background-color: rgba(71, 97, 119, 0.448);
+            box-shadow: 2px 2px 10px black;
         }
         canvas{
             width: 50px;
@@ -47,23 +49,66 @@
             right: 8px;
             bottom: 5px;
             border-radius: 100px;
+            width: 100px;
+            height: 100px;
+            transform: translateX(-20px);
+            font-size: 2rem;
+            border-radius: 100px;
+            padding: 10px;
+            
+        }
+        .flash{
             width: 50px;
             height: 50px;
-            transform: translateX(-20px);
+            top: 50px;
+            border-radius: 100px;
+            position: absolute;
+            left: 10px;
+            transform: translateX(10px);
         }
+        .play{
+             width: 50px;
+            height: 50px;
+            top: 50px;
+            border-radius: 100px;
+            position: absolute;
+            left: 100px;
+            transform: translateX(625px);
+
+        }
+     .rand{
+        width: 50px;
+            height: 50px;
+            top: 50px;
+            border-radius: 100px;
+            position: absolute;
+            right: 10px;
+            transform: translateX(-10px);
+     }
+        
         
     </style>
 </head>
 <body>
     <div class="container">
         <video id="video" autoplay></video>
-        <button onclick="capture()"> <i><i class="fa-solid fa-camera"></i></i></button>
+        <button class="btn" onclick="capture()"> <i><i class="fa-solid fa-camera"></i></i></button>
         
         <canvas id="canvas" width="300" height="200" ></canvas>
     </div>
     <div class="flip">
-        <button><i class="fa-solid fa-camera-rotate"></i></button>
+        <button class="btn"><i class="fa-solid fa-camera-rotate"></i></button>
     </div>
+    <div class="flash">
+        <button class="btn"><i class="fa-solid fa-bolt"></i></button>
+    </div>
+    <div class="play">
+        <button class="btn"><i class="fa-solid fa-film"></i></button>
+    </div>
+    <div class="rand">
+        <button class="btn"><i class="fa-solid fa-sliders"></i></button>
+    </div>
+    
         
     <script>
          var videoTag = document.getElementById('video');
@@ -85,10 +130,6 @@
         
         }
        
-            
-
-       
-        
     </script>
 </body>
 </html>
